@@ -9,7 +9,8 @@
   <meta name="theme-color" content="#f5f3ee">
   <title>DREAM EXPO｜子供が主役の、一生完成しないテーマパーク</title>
   <link rel="icon" href="media/dream-expo-logo.png" type="image/png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=opening-1">
+  <script src="opening.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">本文へ</a>
@@ -24,14 +25,20 @@
   </header>
   <main id="main">
     <section class="hero" aria-labelledby="page-title">
-      <img class="hero-photo" src="media/park.jpg" alt="湖を囲むDREAM EXPOのパビリオン" fetchpriority="high">
+      <img class="hero-photo" src="media/hero-opening.jpg" alt="夕景から夜へ移る空の下、湖を囲むDREAM EXPOのパビリオン" fetchpriority="high">
+      <video class="hero-opening" data-src="media/hero-opening.mp4" preload="none" muted playsinline aria-hidden="true"></video>
+      <span class="hero-light" aria-hidden="true"></span>
       <div class="hero-content">
+        <img class="hero-logo" src="media/dream-expo-logo.png" alt="DREAM EXPO" width="148" height="58">
         <p class="eyebrow"><span></span>2100年の万博 × VR</p>
         <h1 id="page-title">{{ site.data.content.headline | escape | newline_to_br }}</h1>
         <p class="hero-caption">{{ site.data.content.tagline | escape }}</p>
         <a class="button button-light" href="#trailer"><span class="play" aria-hidden="true">▶</span> 体験映像を見る <span class="runtime">37秒</span></a>
       </div>
-      <span class="image-source">開発中の会場画面</span>
+      <div class="hero-tools">
+        <button type="button" class="hero-motion" hidden>背景の映像を再生</button>
+        <span class="image-source">開発中の会場画面</span>
+      </div>
     </section>
     <section id="worlds" class="section worlds" aria-labelledby="worlds-title">
       <div class="section-heading">
